@@ -19,9 +19,11 @@ Tests, was wo geht:
 * Broswer: XR/VR/A 3/6 Achsen?
 * Oculus Quest Browser
 * Oculus Quest Morzilla
-* Oculus GO
-* MacOS Morzilla 
-* MacOS Morzilla XR-Emu.
-* iOS Safari
+* Oculus GO: todo
+* MacOS Morzilla: VR/Auto gehen in Cardboard-Mode, XR ohne Brille für VR-Mode. 
+* MacOS Morzilla mit XR-Emulator: XR/Auto gehen in Emulations-Mode
+* iOS Safari: ...
 
-Verwendet eine Webseite zum ersten mal WebXR wird gefragt, ob sie das darf (immer?)
+Kommentare:
+* Die Webseite zeigt erst im Browserfenster die 3D-Welt. Meist ist da ein Brillen-Symbol zum Wechsel in den VR/AR-Mode
+* Verwendet eine Webseite zum ersten mal WebXR wird gefragt, ob sie das darf (immer?)
