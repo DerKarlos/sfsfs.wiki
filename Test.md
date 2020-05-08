@@ -30,4 +30,4 @@ Tests, was wo geht:
 Kommentare:
 * Die Webseite zeigt erst im Browserfenster die 3D-Welt. Meist ist da ein Brillen-Symbol zum Wechsel in den VR/AR-Mode
 * Verwendet eine Webseite zum ersten mal WebXR wird gefragt, ob sie das darf (immer?)
-* Bei
+* Der Karl-Test zeigt grün an, wenn XR aktiv ist.
