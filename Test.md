@@ -20,10 +20,11 @@ Tests, was wo geht:
 * Oculus Quest Browser
 * Oculus Quest Morzilla
 * Oculus GO: todo
-* MacOS Morzilla: VR/Auto gehen in Cardboard-Mode, XR ohne Brille für VR-Mode. 
-* MacOS Morzilla mit XR-Emulator: XR/Auto gehen in Emulations-Mode
-* iOS Safari: ...
+* MacOS Morzilla: VR/Auto gehen in Cardboard-Mode, bei XR kein Brillensymbol für VR-Mode. 
+* MacOS Morzilla mit XR-Emulator: XR/Auto gehen in Emulations-Mode (voll rechteckig Stereo)
+* iOS Safari: Wie MacOS Morzilla. Es wird gefragt, ob die Webseite die Sensoren nutzten darf. Richtung ist -90 Grad falsch!
 
 Kommentare:
 * Die Webseite zeigt erst im Browserfenster die 3D-Welt. Meist ist da ein Brillen-Symbol zum Wechsel in den VR/AR-Mode
 * Verwendet eine Webseite zum ersten mal WebXR wird gefragt, ob sie das darf (immer?)
+* Bei
