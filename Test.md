@@ -16,7 +16,7 @@ Tests, was wo geht:
 [WebVR](https://playground.babylonjs.com/#TAFSN0#230) /
 [WebXR](https://www.babylonjs-playground.com/#F41V6N) /
 [Auto](https://www.babylonjs-playground.com/#TAFSN0#323) /
-[Karl](https://www.babylonjs-playground.com/#3BNJN2#5)
+[Karl](https://www.babylonjs-playground.com/#3BNJN2#6)
  mit [BabylonJS](https://doc.babylonjs.com/)
 * Broswer: VR/XR/A 3/6 Achsen?
 * Oculus Quest Browser: Es geht alles, nur ob Auto in XR ist, ist noch zu prüfen.
@@ -24,7 +24,7 @@ Tests, was wo geht:
 * Oculus GO: todo
 * MacOS Morzilla: VR/Auto gehen in Cardboard-Mode, bei XR kein Brillensymbol für VR-Mode. 
 * MacOS Morzilla mit XR-Emulator: XR/Auto gehen in Emulations-Mode (voll rechteckig Stereo)
-* iPhone Safari: Wie MacOS Morzilla. Es wird gefragt, ob die Webseite die Sensoren nutzen darf. Richtung ist -90 Grad falsch!
+* iPhone Safari: Wie MacOS Morzilla. Es wird gefragt, ob die Webseite die Sensoren nutzen darf. Richtung ist -90 Grad falsch! Aber nicht bei "Karl"
 * iPad Safari: wie iPhone, aber zeigt im Babylon Playground keine 3D-Szene!
 
 Kommentare:
