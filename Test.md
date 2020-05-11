@@ -20,3 +20,9 @@ Kommentare:
 * Die Webseite zeigt erst im Browserfenster die 3D-Welt. Meist ist da ein Brillen-Symbol zum Wechsel in den VR/AR-Mode
 * Verwendet eine Webseite zum ersten mal WebXR wird gefragt, ob sie das darf (immer?)
 * Der Auto-Test zeigt grün an, wenn XR aktiv ist.
+
+-----------
+
+Historische Katastrophen:
+
+Mit [Playground]( https://babylonjs-playground.com/#3BNJN2#13) war es soweit ok. Auf ac1000.de wollten dann die iOS-Gyros nicht und bei der Quest war auch nur der Cardboard Mode. WebXR wollte nicht, fest auf VR änderte nichts.
