@@ -1,7 +1,8 @@
 Babylon V 4.1 ohne Playground
 
-[Test](http://ac1000.de/sfsfs/b41.html)
-[localhost](http://localhost/sfsfs/b41.html)
+[Test](http://ac1000.de/sfsfs/b41.html) . . . 
+ [localhost](http://localhost/sfsfs/b41.html) 
+[maze](http://ac1000.de/sfsfs/maze.html)
 
 ----------
 Tests, wo geht was:
@@ -25,4 +26,4 @@ Kommentare:
 
 Historische Katastrophen:
 
-Mit [Playground]( https://babylonjs-playground.com/#3BNJN2#13) war es soweit ok. Auf ac1000.de wollten dann die iOS-Gyros nicht und bei der Quest war auch nur der Cardboard Mode. WebXR wollte nicht, fest auf VR änderte nichts.
+Mit [Playground]( https://babylonjs-playground.com/#3BNJN2#13) war es soweit ok. Auf ac1000.de wollten dann die iOS-Gyros nicht und bei der Quest war auch nur der Cardboard Mode. WebXR wollte auf der Quest nicht, fest auf VR änderte nichts. relative Babylon.js files 4.0 oder 4.1 auch nicht.
