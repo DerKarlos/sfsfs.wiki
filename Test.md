@@ -1,10 +1,10 @@
-Babylon V 4.1
+Babylon V 4.1 ohne Playground
 
 [Test](http://ac1000.de/sfsfs/b41.html)
-[localhost](http://localhost/sfsfs/maze.html)
+[localhost](http://localhost/sfsfs/b41.html)
 
 ----------
-Tests, was wo geht:
+Tests, wo geht was:
 [WebVR](https://playground.babylonjs.com/#TAFSN0#230) /
 [WebXR](https://babylonjs-playground.com/#F41V6N) /
 [Auto]( https://babylonjs-playground.com/#3BNJN2#13)[.](https://babylonjs-playground.com/#TAFSN0#323)
@@ -13,14 +13,10 @@ Tests, was wo geht:
 * Oculus Quest Morzilla: Wie iPhone und MacOS ohne Emulation: _kein XR_.
 * Oculus GO: todo
 * MacOS Morzilla: VR und Auto gehen in Cardboard-Mode. _Kein XR_, da kommt schon kein Brillensymbol.
-* MacOS Morzilla mit XR-Emulator: XR und Auto gehen in den Emulations-Mode (voll rechteckige Stereoansicht)
-* iPhone Safari: Wie MacOS Morzilla. Es wird gefragt, ob die Webseite die Sensoren nutzen darf. Richtung ist -90 Grad falsch! Aber nicht bei "Karl"
-* iPad Safari: wie iPhone, aber zeigt im Babylon Playground keine 3D-Szene!
+* MacOS Morzilla mit XR-Emulator: XR und Auto gehen in den Emulations-Mode (voll rechteckige Stereoansicht). Add-on an/aus: Tab neu laden!
+* iPhone/iPad Safari: Wie MacOS Morzilla.  Es wird gefragt, ob die Webseite die Sensoren nutzen darf. Richtung ist -90 Grad falsch! Aber nicht bei "Karl".  WebGL2 nicht aktivieren!  Es geht die Raumrichtungs-Orientierung sporadisch nicht, nur wann und warum?
 
 Kommentare:
 * Die Webseite zeigt erst im Browserfenster die 3D-Welt. Meist ist da ein Brillen-Symbol zum Wechsel in den VR/AR-Mode
 * Verwendet eine Webseite zum ersten mal WebXR wird gefragt, ob sie das darf (immer?)
 * Der Auto-Test zeigt grün an, wenn XR aktiv ist.
-
-Effekte:
-* Beim iPhone geht die Raumrichtungs-Orientierung sporadisch nicht, nur wann und warum?
