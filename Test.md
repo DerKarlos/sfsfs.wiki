@@ -1,5 +1,8 @@
 Babylon V 4.1 ohne Playground
 
+
+[polyfill](https://www.babylonjs-playground.com/#CHF3KW#40)
+
 [Test](http://ac1000.de/sfsfs/b41.html) . . . 
  [localhost](http://localhost/sfsfs/b41.html) 
 [maze](http://ac1000.de/sfsfs/maze.html)
@@ -15,6 +18,7 @@ Tests, wo geht was:
 * Oculus GO: todo
 * MacOS Morzilla: VR und Auto gehen in Cardboard-Mode. _Kein XR_, da kommt schon kein Brillensymbol.
 * MacOS Morzilla mit XR-Emulator: XR und Auto gehen in den Emulations-Mode (voll rechteckige Stereoansicht). Add-on an/aus: Tab neu laden!
+* iPhone/iPad Morzilla [WebXR Viewer](https://apps.apple.com/us/app/webxr-viewer/id1295998056): ???
 * iPhone/iPad Safari: Wie MacOS Morzilla.  Es wird gefragt, ob die Webseite die Sensoren nutzen darf. Richtung ist -90 Grad falsch! Aber nicht bei "Karl".  WebGL2 nicht aktivieren!  Es geht die Raumrichtungs-Orientierung sporadisch nicht, nur wann und warum?
 
 Kommentare:
