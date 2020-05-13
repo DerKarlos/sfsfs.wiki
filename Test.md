@@ -1,7 +1,8 @@
 Babylon V 4.1 ohne Playground
 
 
-[polyfill](https://www.babylonjs-playground.com/#CHF3KW#40)
+[polyfill](http://ac1000.de/sfsfs/polyfill.html) 
+[bad](https://www.babylonjs-playground.com/#CHF3KW#40)
 
 [Test](http://ac1000.de/sfsfs/b41.html) . . . 
  [localhost](http://localhost/sfsfs/b41.html) 
