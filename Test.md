@@ -6,7 +6,9 @@ Babylon V 4.1 ohne Playground
 
 [Test](http://ac1000.de/sfsfs/b41.html) . . . 
  [localhost](http://localhost/sfsfs/b41.html) 
-[maze](http://ac1000.de/sfsfs/maze.html)
+[maze](http://ac1000.de/sfsfs/maze.html) 
+[XRonly](https://www.babylonjs-playground.com/#F41V6N)
+
 
 ----------
 Tests, wo geht was:
