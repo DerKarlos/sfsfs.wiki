@@ -1,4 +1,4 @@
-Matrix: Playground/HTML WebVR/XR/Automatik+useXR/polyfill Mac/iOS/Quest
+Matrix: Playground/HTML WebVR/XR/Automatik+useXR/polyfill Mac/iOS/Quest Teleport
 
 ----------
 Babylon V 4.1 ohne Playground
@@ -14,11 +14,12 @@ Babylon V 4.1 ohne Playground
 ----------
 Tests **mit HTML**, wo geht was:
 [WebVR](http://ac1000.de/sfsfs/webvr_b41.html) /
-
+* MacOS Morzilla (mit XR-Emulator*): alles wie beim Playground
 
 ----------
 Tests **mit Playgrounds**, wo geht was:
-[WebVR](https://www.babylonjs-playground.com/#12CRTH#1)[.](https://playground.babylonjs.com/#TAFSN0#230) /
+
+[WebVR](https://www.babylonjs-playground.com/#3BNJN2#15)[.](https://www.babylonjs-playground.com/#12CRTH#1)[.](https://playground.babylonjs.com/#TAFSN0#230) /
 [WebXR](https://babylonjs-playground.com/#F41V6N) /
 [Auto]( https://babylonjs-playground.com/#3BNJN2#13)[.](https://babylonjs-playground.com/#TAFSN0#323)
  mit [BabylonJS](https://doc.babylonjs.com/) todo: 3/6 Achsen?
