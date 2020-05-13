@@ -20,7 +20,7 @@ Tests **mit HTML**, wo geht was:
 Tests **mit Playgrounds**, wo geht was:
 
 [WebVR](https://www.babylonjs-playground.com/#3BNJN2#15)[.](https://www.babylonjs-playground.com/#12CRTH#1)[.](https://playground.babylonjs.com/#TAFSN0#230) /
-[WebXR](https://babylonjs-playground.com/#F41V6N) /
+[WebXR](https://www.babylonjs-playground.com/#3BNJN2#16)[.](https://babylonjs-playground.com/#F41V6N) /
 [Auto]( https://babylonjs-playground.com/#3BNJN2#13)[.](https://babylonjs-playground.com/#TAFSN0#323)
  mit [BabylonJS](https://doc.babylonjs.com/) todo: 3/6 Achsen?
 * Oculus Quest Browser: VR geht, **XR** geht, auch per Auto.
