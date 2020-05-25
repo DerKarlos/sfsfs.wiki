@@ -1,8 +1,10 @@
+https://mixedreality.mozilla.org/hello-webxr/
+
+---------------
+
 [BabylonJS](https://doc.babylonjs.com/) V 4.1
 
 * Test-Matrix: Playground/HTML WebVR/XR/Automatik+useXR/polyfill/6Axen Mac/iOS/Quest Teleport
-
-----------
 
 [polyfill](http://ac1000.de/sfsfs/polyfill.html) 
 [bad](https://www.babylonjs-playground.com/#CHF3KW#40)
@@ -13,7 +15,8 @@
 ----------
 Tests **mit HTML**, wo geht was:
 [WebVR](http://ac1000.de/sfsfs/webvr_b41.html) /
-* MacOS Morzilla (mit XR-Emulator*): alles wie beim Playground
+* MacOS Morzilla (ohne/mit XR-Emulator*): alles wie beim Playground. Auch ohne useXR wird der aktive Emulator genutzt; egal!
+* iPhone/iPad Safari: Cyros gehen nicht!???
 
 ----------
 Tests **mit Playgrounds**, wo geht was :
