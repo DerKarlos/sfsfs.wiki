@@ -17,9 +17,9 @@ Gorilla https://theellenfund.org/getvr
 
 
 ----------
-Tests **mit HTML**, wo geht was:
-[WebVR](http://ac1000.de/sfsfs/webvr_b41.html) /
-[WebXR](https://osmgo.org/xr/webxr_b41.html) (go) /
+Tests **mit HTML** (OSMgo.org wegen httpS!), wo geht was:
+[WebVR](https://osmgo.org/xr/webvr_b41.html) /
+[WebXR](https://osmgo.org/xr/webxr_b41.html) /
 * MacOS Morzilla (ohne/mit XR-Emulator*): alles wie beim Playground. Auch ohne useXR wird der aktive Emulator genutzt; egal!
 * iPhone/iPad Safari: Cyros gehen nicht!???
 
@@ -47,4 +47,4 @@ Kommentare:
 
 Historische Katastrophen:
 
-Mit [Playground]( https://babylonjs-playground.com/#3BNJN2#13) war es soweit ok. Auf ac1000.de wollten dann die iOS-Gyros nicht und bei der Quest war auch nur der Cardboard Mode. WebXR wollte auf der Quest nicht, fest auf VR änderte nichts. relative Babylon.js files 4.0 oder 4.1 auch nicht.
+Mit [Playground]( https://babylonjs-playground.com/#3BNJN2#13) war es soweit ok. Auf ac1000.de wollten dann die iOS-Gyros nicht und bei der Quest war auch nur der Cardboard Mode. WebXR wollte auf der Quest nicht, fest auf VR änderte nichts. relative Babylon.js files 4.0 oder 4.1 auch nicht. LÖSUNG: Das geht nur mit https wie Save! Für XR und VR, auch wegen der Zugriffe auf Device-Orientation daten.
