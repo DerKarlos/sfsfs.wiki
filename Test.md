@@ -20,8 +20,14 @@ Gorilla https://theellenfund.org/getvr
 Tests **mit HTML** (OSMgo.org wegen httpS!), wo geht was:
 [WebVR](https://osmgo.org/xr/webvr_b41.html) /
 [WebXR](https://osmgo.org/xr/webxr_b41.html) /
-* MacOS Morzilla (ohne/mit XR-Emulator*): alles wie beim Playground. Auch ohne useXR wird der aktive Emulator genutzt; egal!
-* iPhone/iPad Safari: Cyros gehen nicht!???
+* Oculus Quest Browser: VR geht, **XR** geht, ...todo
+* Oculus Quest Morzilla: VR geht, bei XR kommt beim "Klick" auf das Brillensymbol darin ein "ERROR" todo
+* Oculus GO: todo, hab keine, wer mag?
+* MacOS Morzilla: VR und useXR gehen in den Cardboard-Mode. _Kein XR_, da kommt schon kein Brillensymbol.
+* MacOS Morzilla **mit XR-Emulator**: XR geht in den Emulations-Mode: voll rechteckige Stereoansicht. (Add-on an/aus: Tab neu laden!)
+* iPhone/iPad Morzilla-[WebXR Viewer 2.0 (280)](https://apps.apple.com/us/app/webxr-viewer/id1295998056): Da sollte XR gehen, tuts aber nicht??? :-(  KEIN Brillensymbol! Aber VR geht in Cardbord-Mode
+* iPhone/iPad Safari: Wie MacOS Morzilla.  Es wird einmal pro URL gefragt, ob die Webseite die Sensoren nutzen darf. WebGL2 nicht aktivieren! Richtung ist -90 Grad falsch!
+
 
 ----------
 Tests **mit Playgrounds**, wo geht was :
