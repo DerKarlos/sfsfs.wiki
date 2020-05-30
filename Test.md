@@ -19,7 +19,7 @@ Gorilla https://theellenfund.org/getvr
 ----------
 Tests **mit HTML**, wo geht was:
 [WebVR](http://ac1000.de/sfsfs/webvr_b41.html) /
-[WebXR](http://osmgo.org/xr/webxr_b41.html) (go) /
+[WebXR](https://osmgo.org/xr/webxr_b41.html) (go) /
 * MacOS Morzilla (ohne/mit XR-Emulator*): alles wie beim Playground. Auch ohne useXR wird der aktive Emulator genutzt; egal!
 * iPhone/iPad Safari: Cyros gehen nicht!???
 
