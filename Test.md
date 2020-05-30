@@ -1,6 +1,8 @@
-https://mixedreality.mozilla.org/hello-webxr/
+WebXR https://mixedreality.mozilla.org/hello-webxr/
 
-https://webxr-ios.webxrexperiments.com/splash.html
+Edit https://webxr-ios.webxrexperiments.com/splash.html
+
+Gorilla https://theellenfund.org/getvr
 
 ---------------
 
