@@ -1,6 +1,6 @@
 WebXR https://mixedreality.mozilla.org/hello-webxr/
 
-Edit https://webxr-ios.webxrexperiments.com/splash.html
+WebAR https://webxr-ios.webxrexperiments.com/splash.html
 
 Gorilla https://theellenfund.org/getvr
 
@@ -19,6 +19,7 @@ Gorilla https://theellenfund.org/getvr
 ----------
 Tests **mit HTML**, wo geht was:
 [WebVR](http://ac1000.de/sfsfs/webvr_b41.html) /
+[WebXR](http://ac1000.de/sfsfs/webxr_b41.html) /
 * MacOS Morzilla (ohne/mit XR-Emulator*): alles wie beim Playground. Auch ohne useXR wird der aktive Emulator genutzt; egal!
 * iPhone/iPad Safari: Cyros gehen nicht!???
 
