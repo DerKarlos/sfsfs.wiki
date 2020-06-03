@@ -21,11 +21,11 @@ Dragon-Hub:  hub.link/F96AbPc   https://hubs.mozilla.com/F96AbPc/karlos-space/
 ----------
 Tests für WebVR/WebXR, wo geht was:
 * WebVR:
-[https](https://osmgo.org/xr/webvr_b41.html) /
-[http](http://osmgo.org/xr/webvr_b41.html)
+[https](https://osmgo.org/xr/webvr.html) /
+[http](http://osmgo.org/xr/webvr.html)
 * WebXR:
-[https](https://osmgo.org/xr/webxr_b41.html) /
-[http](http://osmgo.org/xr/webxr_b41.html)
+[https](https://osmgo.org/xr/webxr.html) /
+[http](http://osmgo.org/xr/webxr.html)
 
 
 
