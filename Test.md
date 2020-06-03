@@ -19,9 +19,21 @@ Dragon-Hub:  hub.link/F96AbPc   https://hubs.mozilla.com/F96AbPc/karlos-space/
 
 
 ----------
+Tests für WebVR/WebXR, wo geht was:
+* WebVR:
+[https](https://osmgo.org/xr/webvr_b41.html) /
+[http](http://osmgo.org/xr/webvr_b41.html)
+* WebXR:
+[https](https://osmgo.org/xr/webxr_b41.html) /
+[http](http://osmgo.org/xr/webxr_b41.html)
+
+
+
+(OSMgo.org wegen httpS!)
+
+
+----------
 Tests **mit HTML** (OSMgo.org wegen httpS!), wo geht was:
-[WebVR](https://osmgo.org/xr/webvr_b41.html) /
-[WebXR](https://osmgo.org/xr/webxr_b41.html) /
 * Oculus Quest Browser: VR geht, **XR** geht, ...todo
 * Oculus Quest Morzilla: VR geht, bei XR kommt beim "Klick" auf das Brillensymbol darin ein "ERROR" todo
 * Oculus GO: todo, hab keine, wer mag?
