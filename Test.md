@@ -24,8 +24,7 @@ Tests für WebVR/WebXR, wo geht was:
 [https](https://osmgo.org/xr/webvr.html) /
 [http](http://osmgo.org/xr/webvr.html)
 * WebXR:
-[https](https://osmgo.org/xr/webxr.html) /
-[http](http://osmgo.org/xr/webxr.html)
+[https](https://osmgo.org/xr/webxr.html)
 
 
 
