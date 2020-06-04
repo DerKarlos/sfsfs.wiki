@@ -23,7 +23,7 @@ Tests für WebVR/WebXR, wo geht was:
 * WebVR:
 [play](https://www.babylonjs-playground.com/#3BNJN2#15)[.](https://www.babylonjs-playground.com/#12CRTH#1)[.](https://playground.babylonjs.com/#TAFSN0#230) /
 [https](https://osmgo.org/xr/webvr.html) /
-[useXR](https://osmgo.org/xr/webvr.html&useXR)
+[useXR](https://osmgo.org/xr/webvr.html?useXR)
 * WebXR:
 [play](https://www.babylonjs-playground.com/#3BNJN2#16)[..](https://babylonjs-playground.com/#F41V6N) /
 [https](https://osmgo.org/xr/webxr.html)
