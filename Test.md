@@ -21,14 +21,13 @@ Dragon-Hub:  hub.link/F96AbPc   https://hubs.mozilla.com/F96AbPc/karlos-space/
 ----------
 Tests für WebVR/WebXR, wo geht was:
 * WebVR:
+[play](https://www.babylonjs-playground.com/#3BNJN2#15)[.](https://www.babylonjs-playground.com/#12CRTH#1)[.](https://playground.babylonjs.com/#TAFSN0#230) /
 [https](https://osmgo.org/xr/webvr.html) /
-[http](http://osmgo.org/xr/webvr.html)
+[useXR](https://osmgo.org/xr/webvr.html&useXR)
 * WebXR:
+[play](https://www.babylonjs-playground.com/#3BNJN2#16)[..](https://babylonjs-playground.com/#F41V6N) /
 [https](https://osmgo.org/xr/webxr.html)
 
-
-
-(OSMgo.org wegen httpS!)
 
 
 ----------
@@ -58,9 +57,11 @@ polyfill???
 * iPhone/iPad Safari: Wie MacOS Morzilla.  Es wird gefragt, ob die Webseite die Sensoren nutzen darf. WebGL2 nicht aktivieren! Richtung ist -90 Grad falsch! Aber nicht bei "Karl"???   Es geht die Raumrichtungs-Orientierung sporadisch nicht, nur wann und warum???
 
 Kommentare:
-* Die Webseite zeigt erst im virtuellen Browserfenster die 3D-Welt. Meist ist da ein Brillen-Symbol zum Wechsel in den VR/AR-Mode.
-* Verwendet eine Webseite zum ersten mal WebXR wird gefragt, ob sie das darf (immer?)
-* Der useXR-Test zeigt grün an, wenn XR aktiv ist.
+* Es sollte kein Unterschied zwischen https und Babylon Playground sein (Oculus-Firefox?!)
+* Die Webseiten zeigen erst im virtuellen Browserfenster die 3D-Welt. Meist ist da ein Brillen-Symbol zum Wechsel in den VR/AR-Mode.
+* Verwendet eine Webseite zum ersten mal WebXR wird (einmalig) gefragt, ob sie das darf.
+* Der WebVR-Test zeigt den Würfel grün an, wenn XR aktiv ist.
+* Wenn kein VR sondern nur XR da ist, wird bei createDefaultVRExperience das useXR automatisch gesetzt.
 
 -----------
 
