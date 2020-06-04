@@ -8,14 +8,15 @@ Test-Matrix: Playground/HTML WebVR/XR/Automatik+useXR/polyfill/6Axen Mac/iOS/Que
 [useXR](https://osmgo.org/xr/webvr.html?useXR)
 * WebXR:
 [play](https://www.babylonjs-playground.com/#3BNJN2#16)[..](https://babylonjs-playground.com/#F41V6N) /
-[https](https://osmgo.org/xr/webxr.html)
+[https](https://osmgo.org/xr/webxr.html) /
+[polyfill](https://osmgo.org/xr/polyfill.html)
 
 Geräte und Browser, die gehen sollten, als Virtuelle Welt oder als Cardboard-Mode:
 * Oculus Quest Browser: ok sind VR, XR und useXR. Hier wird useXR von Babylon wohl ohnehin gesetzt, da es kein VR mehr gibt.
 * Oculus Quest Morzilla: ok ist VR, bei XR und useXR kommt beim "Klick" auf das Brillensymbol darin ein "ERROR". Playground ist aber ok! TODO!
 * Oculus GO: Habe ich nicht, wer mag testen? TODO!
 * iPhone/iPad Firefox/Safari: ok sind VR und useRX, **kein XR**. WebGL2 nicht aktivieren! Richtung ist -90 Grad falsch! Aber nicht bei "Karl"??? 
-* MacOS Firefox/Safari: ok sind VR und useXR, es kommt der Cardboard-Mode. **Kein XR**, da kommt schon kein Brillensymbol!
+* MacOS Firefox/Safari: ok sind VR und useXR, es kommt der Cardboard-Mode. **Kein XR**, kein Brillensymbol. Polyfill geht ohne Bedienungsmöglickheit TODO!
 
 Kommentare:
 * Es sollte kein Unterschied zwischen https und Babylon Playground sein (Oculus-Firefox?!)
