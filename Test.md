@@ -12,10 +12,10 @@ Test-Matrix: Playground/HTML WebVR/XR/Automatik+useXR/polyfill/6Axen Mac/iOS/Que
 [polyfill](https://osmgo.org/xr/polyfill.html)
 
 Geräte und Browser, die gehen sollten, als Virtuelle Welt oder als Cardboard-Mode:
-* Oculus Quest Browser: ok sind VR, XR und useXR. Hier wird useXR von Babylon wohl ohnehin gesetzt, da es kein VR mehr gibt.
-* Oculus Quest Morzilla: ok ist VR, bei XR und useXR kommt beim "Klick" auf das Brillensymbol darin ein "ERROR". Playground ist aber ok! TODO!
+* Oculus Quest Browser: ok sind VR und useXR, XR und Polyfill. Hier wird useXR von Babylon wohl ohnehin gesetzt, da es kein VR mehr gibt.
+* Oculus Quest Morzilla: ok ist VR, bei useXR, XR, auch Polyfill kommt beim "Klick" auf das Brillensymbol darin ein "ERROR". Playground ist aber ok! TODO!
 * Oculus GO: Habe ich nicht, wer mag testen? TODO!
-* iPhone/iPad Firefox/Safari: ok sind VR und useRX, **kein XR**. WebGL2 nicht aktivieren! Richtung ist -90 Grad falsch! Aber nicht bei "Karl"??? 
+* iPhone/iPad Firefox/Safari: ok sind VR und useRX, **kein XR auch mit Polyfill**. WebGL2 nicht aktivieren! Richtung ist -90 Grad falsch! Aber nicht bei "Karl"??? 
 * MacOS Firefox/Safari: ok sind VR und useXR, es kommt der Cardboard-Mode. **Kein XR**, kein Brillensymbol. Polyfill geht ohne Bedienungsmöglickheit TODO!
 
 Kommentare:
