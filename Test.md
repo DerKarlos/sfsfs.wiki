@@ -1,5 +1,7 @@
 ## Tests für WebVR/WebXR, wo geht was
 
+https://osmgo.org/xr/maze.html
+
 Test-Matrix: Playground/HTML WebVR/XR/Automatik+useXR/polyfill/6Axen Mac/iOS/Quest Teleport
 
 * WebVR:
@@ -45,6 +47,4 @@ Links notiert:
 * Dragon-Hub:  hub.link/F96AbPc   https://hubs.mozilla.com/F96AbPc/karlos-space/
 
 TODO weg
-* [polyfill](http://ac1000.de/sfsfs/polyfill.html) 
-* [bad](https://www.babylonjs-playground.com/#CHF3KW#40)
-* [maze](http://ac1000.de/sfsfs/maze.html) 
+* [bad tennis](https://www.babylonjs-playground.com/#CHF3KW#40)
