@@ -20,6 +20,14 @@ Geräte und Browser, die gehen sollten, als Virtuelle Welt oder als Cardboard-Mo
 * iPhone/iPad Firefox/Safari: ok sind VR und useRX, **kein XR auch mit Polyfill**. WebGL2 nicht aktivieren! Richtung ist -90 Grad falsch! Aber nicht bei "Karl"??? 
 * MacOS Firefox/Safari: ok sind VR und useXR, es kommt der Cardboard-Mode. **Kein XR**, kein Brillensymbol. Polyfill geht ohne Bedienungsmöglickheit TODO!
 
+* polyfill:
+oculus Browser: ok.
+oculus Firefox: [Error]
+macOS Firefox/Safari is ok localhost=>no https but ok anyway.
+iOS Firefox: Error 0 und keine Orientation.
+iOS Safari: is ok, first there is a dialog "Put into Cardboard". First rotate to landscape to avoid raw pixel solution. It looks like right and left view are swapped.
+
+
 Kommentare:
 * Es sollte kein Unterschied zwischen https und Babylon Playground sein (Oculus-Firefox?!)
 * Die Webseiten zeigen erst im virtuellen Browserfenster die 3D-Welt. Meist ist da ein Brillen-Symbol zum Wechsel in den VR/AR-Mode.
@@ -35,7 +43,7 @@ Historische Katastrophen:
 
 Mit Playground war folgendes soweit ok. Per http auf ac1000.de wollten dann die iOS-Gyros/Device-Orientation nicht und bei der Quest war auch nur der Cardboard Mode. WebXR wollte auf der Quest nicht. LÖSUNG: Nur mit https wie "Save"! geht alles. Im Test-Code wird jetzt automatisch auf https gewechselt.
 
-useXR bei Okulus Firefox gibt "Error" in der Brille.
+useXR bei Okulus Firefox gibt "Error" in der Brille. TODO
 
 ---------------
 
@@ -45,6 +53,4 @@ Links notiert:
 * WebAR https://webxr-ios.webxrexperiments.com/splash.html
 * Gorilla https://theellenfund.org/getvr
 * Dragon-Hub:  hub.link/F96AbPc   https://hubs.mozilla.com/F96AbPc/karlos-space/
-
-TODO weg
-* [bad tennis](https://www.babylonjs-playground.com/#CHF3KW#40)
+* TODO: weg? [bad tennis](https://www.babylonjs-playground.com/#CHF3KW#40)
