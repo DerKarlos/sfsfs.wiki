@@ -1,6 +1,7 @@
 ## Tests für WebVR/WebXR, wo geht was
 
-https://osmgo.org/xr/maze.html
+* https://osmgo.org/xr/maze.html
+* https://doc.babylonjs.com/search/?bjsq=webxr
 
 Test-Matrix: Playground/HTML WebVR/XR/Automatik+useXR/polyfill/6Axen Mac/iOS/Quest Teleport
 
