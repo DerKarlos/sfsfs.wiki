@@ -3,7 +3,7 @@
 * BJS [Forum](https://forum.babylonjs.com/) [Doku "WebXR"](https://doc.babylonjs.com/search/?bjsq=webxr)
 * [MAZE](https://osmgo.org/xr/maze.html)
 * [Stars](https://osmgo.org/xr/stars.html) [localhoSt](https://192.168.1.155:8080/sfsfs/stars.html)
-
+* [Blocks](https://osmgo.org/xr/blocks.html) [localhoSt](https://192.168.1.155:8080/sfsfs/blocks.html)
 
 Test-Matrix: Playground/HTML WebVR/XR/Automatik+useXR/polyfill/6Axen Mac/iOS/Quest Teleport
 
