@@ -57,3 +57,4 @@ Links notiert:
 * Gorilla https://theellenfund.org/getvr
 * Dragon-Hub:  hub.link/F96AbPc   https://hubs.mozilla.com/F96AbPc/karlos-space/
 * TODO: weg? [bad tennis](https://www.babylonjs-playground.com/#CHF3KW#40)
+* [LocalHostHttpS](https://medium.com/@jonsamp/how-to-set-up-https-on-localhost-for-macos-b597bcf935ee)
