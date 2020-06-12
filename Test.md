@@ -48,6 +48,8 @@ Mit Playground war folgendes soweit ok. Per http auf ac1000.de wollten dann die 
 
 useXR bei Okulus Firefox gibt "Error" in der Brille. TODO
 
+Heute war ein guter Tag (2002-06-11): Auf dem Mac läuft jetzt ein httpS-Server und mit dem Firefox WebXR-Emulator kann man Kopf und Hände simmulieren!
+
 ---------------
 
 Links notiert:
