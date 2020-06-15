@@ -1,6 +1,6 @@
 ## Tests für WebVR/WebXR, wo geht was
 
-* [BabylonJS](https://doc.babylonjs.com/): [Forum](https://forum.babylonjs.com/) [Doku:WebXR](https://doc.babylonjs.com/search/?bjsq=webxr) [playgr.seach](https://doc.babylonjs.com/playground/) / Browser [about:addons](ftp:about:addons) [chrome://flags](http:chrome://flags)
+* [BabylonJS](https://doc.babylonjs.com/): [Forum](https://forum.babylonjs.com/) [Doku:WebXR](https://doc.babylonjs.com/search/?bjsq=webxr) [playgr.seach](https://doc.babylonjs.com/playground/) / Browser [about:addons](about:addons) [chrome://flags](chrome://flags)
 * [MAZE](https://osmgo.org/xr/maze.html)
 * [localhoSt](https://192.168.1.155:8080/sfsfs/stars.html)   [Stars](https://osmgo.org/xr/stars.html)
 * [localhoSt](https://192.168.1.155:8080/sfsfs/blocks.html) [Blocks](https://osmgo.org/xr/blocks.html)
