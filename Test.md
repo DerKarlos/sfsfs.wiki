@@ -1,9 +1,9 @@
 ## Tests für WebVR/WebXR, wo geht was
 
-* BJS [Forum](https://forum.babylonjs.com/) [Doku "WebXR"](https://doc.babylonjs.com/search/?bjsq=webxr)
+* [BabylonJS](https://doc.babylonjs.com/): [Forum](https://forum.babylonjs.com/) [Doku:WebXR](https://doc.babylonjs.com/search/?bjsq=webxr) [playgr.seach](https://doc.babylonjs.com/playground/) / Browser [addons](http:about:addons) [flags](http:chrome://flags)
 * [MAZE](https://osmgo.org/xr/maze.html)
-* [Stars](https://osmgo.org/xr/stars.html) [localhoSt](https://192.168.1.155:8080/sfsfs/stars.html)
-* [Blocks](https://osmgo.org/xr/blocks.html) [localhoSt](https://192.168.1.155:8080/sfsfs/blocks.html)
+* [localhoSt](https://192.168.1.155:8080/sfsfs/stars.html)   [Stars](https://osmgo.org/xr/stars.html)
+* [localhoSt](https://192.168.1.155:8080/sfsfs/blocks.html) [Blocks](https://osmgo.org/xr/blocks.html)
 
 Test-Matrix: Playground/HTML WebVR/XR/Automatik+useXR/polyfill/6Axen Mac/iOS/Quest Teleport
 
@@ -53,10 +53,9 @@ Heute war ein guter Tag (2002-06-11): Auf dem Mac läuft jetzt ein httpS-Server 
 ---------------
 
 Links notiert:
-* [BabylonJS](https://doc.babylonjs.com/) V 4.1
 * WebXR https://mixedreality.mozilla.org/hello-webxr/
 * WebAR https://webxr-ios.webxrexperiments.com/splash.html
 * Gorilla https://theellenfund.org/getvr
 * Dragon-Hub:  hub.link/F96AbPc   https://hubs.mozilla.com/F96AbPc/karlos-space/
 * TODO: weg? [bad tennis](https://www.babylonjs-playground.com/#CHF3KW#40)
-* [LocalHostHttpS](https://medium.com/@jonsamp/how-to-set-up-https-on-localhost-for-macos-b597bcf935ee)
+* [How to localhost httpS](https://medium.com/@jonsamp/how-to-set-up-https-on-localhost-for-macos-b597bcf935ee)
