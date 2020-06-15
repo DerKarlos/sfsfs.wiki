@@ -10,11 +10,12 @@ Test-Matrix: Playground/HTML WebVR/XR/Automatik+useXR/polyfill/6Axen Mac/iOS/Que
 * WebVR:
 [play](https://www.babylonjs-playground.com/#3BNJN2#15)[.](https://www.babylonjs-playground.com/#12CRTH#1)[.](https://playground.babylonjs.com/#TAFSN0#230) /
 [https](https://osmgo.org/xr/webvr.html) /
-[useXR](https://osmgo.org/xr/webvr.html?useXR)
+[useXR](https://osmgo.org/xr/webvr.html?useXR) [lh](https://192.168.1.155:8080/sfsfs/webvr.html)
 * WebXR:
 [play](https://www.babylonjs-playground.com/#3BNJN2#16)[..](https://babylonjs-playground.com/#F41V6N) /
 [https](https://osmgo.org/xr/webxr.html) /
-[polyfill](https://osmgo.org/xr/polyfill.html)
+[polyfill](https://osmgo.org/xr/polyfill.html) [lh](https://192.168.1.155:8080/sfsfs/polyfill.html)
+
 
 Geräte und Browser, die gehen sollten, als Virtuelle Welt oder als Cardboard-Mode:
 * Oculus Quest Browser: ok sind VR und useXR, XR und Polyfill. Hier wird useXR von Babylon wohl ohnehin gesetzt, da es kein VR mehr gibt.
