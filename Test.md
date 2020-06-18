@@ -2,11 +2,12 @@
 
 * [BabylonJS](https://doc.babylonjs.com/): [Forum](https://forum.babylonjs.com/) [Doku:WebXR](https://doc.babylonjs.com/search/?bjsq=webxr) [playgr.seach](https://doc.babylonjs.com/playground/) / Browser [about:addons](about:addons) [chrome://flags](chrome://flags)
 * [MAZE](https://osmgo.org/xr/maze.html)
-* [localhoSt](https://192.168.1.155:8080/sfsfs/stars.html)   [Stars](https://osmgo.org/xr/stars.html)
-* [localhoSt](https://192.168.1.155:8080/sfsfs/blocks.html) [Blocks](https://osmgo.org/xr/blocks.html)
+* [lh](https://192.168.1.155:8080/sfsfs/stars.html)   [Stars](https://osmgo.org/xr/stars.html)
+* [lh](https://192.168.1.155:8080/sfsfs/blocks.html) [Blocks](https://osmgo.org/xr/blocks.html)
 
 Test-Matrix: Playground/HTML WebVR/XR/Automatik+useXR/polyfill/6Axen Mac/iOS/Quest Teleport
 
+* iTest:   [lh](https://192.168.1.155:8080/sfsfs/itest.html) / [https](https://osmgo.org/xr/itest.html) 
 * Check:   [lh](https://192.168.1.155:8080/sfsfs/check.html) / [https](https://osmgo.org/xr/check.html) 
 * WebVR:
 [play](https://www.babylonjs-playground.com/#3BNJN2#15)[.](https://www.babylonjs-playground.com/#12CRTH#1)[.](https://playground.babylonjs.com/#TAFSN0#230) /
@@ -18,7 +19,7 @@ Test-Matrix: Playground/HTML WebVR/XR/Automatik+useXR/polyfill/6Axen Mac/iOS/Que
 * polyfill: 
 [play](https://www.babylonjs-playground.com/#JA1ND3#260)
 [.](https://www.babylonjs-playground.com/#3BNJN2#17) /
-[https](https://osmgo.org/xr/polyfill.html) / [lh](https://192.168.1.155:8080/sfsfs/polyfill.html)
+[https](https://osmgo.org/xr/polyfill.html) / [lh](https://192.168.1.155:8080/sfsfs/polyfill.html) (https und lh reagieren ungleich falsch)
 
 
 Geräte und Browser, die gehen sollten, als Virtuelle Welt oder als Cardboard-Mode:
