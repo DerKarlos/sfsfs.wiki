@@ -8,18 +8,22 @@
 Test-Matrix: Playground/HTML WebVR/XR/Automatik+useXR/polyfill/6Axen Mac/iOS/Quest Teleport
 
 * iTest:   [lh](https://192.168.1.155:8080/sfsfs/itest.html) / [https](https://osmgo.org/xr/itest.html) 
-* Check:   [lh](https://192.168.1.155:8080/sfsfs/check.html) / [https](https://osmgo.org/xr/check.html) 
+  Check:   [lh](https://192.168.1.155:8080/sfsfs/check.html) / [https](https://osmgo.org/xr/check.html) 
 * WebVR:
-[play](https://www.babylonjs-playground.com/#3BNJN2#15)[.](https://www.babylonjs-playground.com/#12CRTH#1)[.](https://playground.babylonjs.com/#TAFSN0#230) /
-[https](https://osmgo.org/xr/webvr.html) /
-[useXR](https://osmgo.org/xr/webvr.html?useXR) [lh](https://192.168.1.155:8080/sfsfs/webvr.html)
+[lh](https://192.168.1.155:8080/sfsfs/webvr.html) / 
+[https](https://osmgo.org/xr/webvr.html) / 
+[play](https://www.babylonjs-playground.com/#3BNJN2#15)[.](https://www.babylonjs-playground.com/#12CRTH#1)[.](https://playground.babylonjs.com/#TAFSN0#230) / 
+[useXR](https://osmgo.org/xr/webvr.html?useXR)
 * WebXR:
-[play](https://www.babylonjs-playground.com/#3BNJN2#16)[..](https://babylonjs-playground.com/#F41V6N) /
+[lh](https://192.168.1.155:8080/sfsfs/webxr.html) / 
 [https](https://osmgo.org/xr/webxr.html)
+[play](https://www.babylonjs-playground.com/#3BNJN2#16)[..](https://babylonjs-playground.com/#F41V6N) /
 * polyfill: 
+[lh](https://192.168.1.155:8080/sfsfs/polyfill.html) 
+[https](https://osmgo.org/xr/polyfill.html) / 
 [play](https://www.babylonjs-playground.com/#JA1ND3#260)
 [.](https://www.babylonjs-playground.com/#3BNJN2#17) /
-[https](https://osmgo.org/xr/polyfill.html) / [lh](https://192.168.1.155:8080/sfsfs/polyfill.html) (https und lh reagieren ungleich falsch)
+(https und lh reagieren ungleich falsch)
 
 
 Geräte und Browser, die gehen sollten, als Virtuelle Welt oder als Cardboard-Mode:
