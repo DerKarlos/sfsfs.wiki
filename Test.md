@@ -69,5 +69,6 @@ Links notiert:
 * Dragon-Hub:  hub.link/F96AbPc   https://hubs.mozilla.com/F96AbPc/karlos-space/
 * TODO: weg? [bad tennis](https://www.babylonjs-playground.com/#CHF3KW#40)
 * [How to localhost httpS](https://medium.com/@jonsamp/how-to-set-up-https-on-localhost-for-macos-b597bcf935ee)  (~/.bash_profile↵  https-server↵)
+* Varniche Cache deaktivieren: https://help.one.com/hc/de/articles/115005586269-Wie-kann-ich-den-Varnish-Cache-deaktivieren-
 
 
