@@ -7,7 +7,7 @@
 
 Test-Matrix: Playground/HTML WebVR/XR/Automatik+useXR/polyfill/6Axen Mac/iOS/Quest Teleport
 
-* im-hud:  [lh](https://192.168.1.155:8080/sfsfs/test_im_hud.html) / [https](https://osmgo.org/xr/test_im_hud.html) 
+* im-hmd:  [lh](https://192.168.1.155:8080/sfsfs/test_im_hmd.html) / [https](https://osmgo.org/xr/test_im_hmd.html) --
   Check:   [lh](https://192.168.1.155:8080/sfsfs/check.html) / [https](https://osmgo.org/xr/check.html) 
 * WebVR:
 [lh](https://192.168.1.155:8080/sfsfs/webvr.html) / 
@@ -71,6 +71,6 @@ Links notiert:
 * [How to localhost httpS](https://medium.com/@jonsamp/how-to-set-up-https-on-localhost-for-macos-b597bcf935ee)  (~/.bash_profile↵  https-server↵)
 * Varniche Cache deaktivieren: https://help.one.com/hc/de/articles/115005586269-Wie-kann-ich-den-Varnish-Cache-deaktivieren-
 * Änderung in local-httpS kommen beim iPhone nicht durch !!! Browser-Daten löschen
-
+* beautifuller ^altB
 
 
