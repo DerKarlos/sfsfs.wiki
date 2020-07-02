@@ -74,3 +74,10 @@ Links notiert:
 * beautifuller ^altB
 
 
+To debug, changes should get valide without cashe used:
+* about:config
+* browser.cache.disk.enable = false
+* browser.cache.memory.enable = false
+* browser.cache.offline.enable = false
+
+
