@@ -1,9 +1,15 @@
 ## Tests für WebVR/WebXR, wo geht was
 
 * [BabylonJS](https://doc.babylonjs.com/): [Forum](https://forum.babylonjs.com/) [Doku:WebXR](https://doc.babylonjs.com/search/?bjsq=webxr) [playgr.seach](https://doc.babylonjs.com/playground/) / Browser [about:addons](about:addons) [chrome://flags](chrome://flags)
-* [MAZE](https://osmgo.org/xr/maze.html)
-* [lh](https://192.168.1.155:8080/sfsfs/stars.html)   [Stars](https://osmgo.org/xr/stars.html)
+
+
+
+* [l](https://192.168.1.155:8080/sfsfs/rsim.html)
+[h](https://10.10.23.2:8080/sfsfs/rsim.html)
+[rsim](https://osmgo.org/xr/rsim.html)
 * [lh](https://192.168.1.155:8080/sfsfs/blocks.html) [Blocks](https://osmgo.org/xr/blocks.html)
+* [lh](https://192.168.1.155:8080/sfsfs/stars.html)   [Stars](https://osmgo.org/xr/stars.html)
+* [MAZE](https://osmgo.org/xr/maze.html)
 
 Test-Matrix: Playground/HTML WebVR/XR/Automatik+useXR/polyfill/6Axen Mac/iOS/Quest Teleport
 
