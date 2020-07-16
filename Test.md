@@ -4,9 +4,7 @@
 
 
 
-* [l](https://192.168.1.155:8080/sfsfs/rsim.html)
-[h](https://10.10.23.2:8080/sfsfs/rsim.html)
-[rsim](https://osmgo.org/xr/rsim.html)
+* [lh](https://192.168.1.155:8080/sfsfs/rsim.html)     [rsim](https://osmgo.org/xr/rsim.html)
 * [lh](https://192.168.1.155:8080/sfsfs/blocks.html) [Blocks](https://osmgo.org/xr/blocks.html)
 * [lh](https://192.168.1.155:8080/sfsfs/stars.html)   [Stars](https://osmgo.org/xr/stars.html)
 * [MAZE](https://osmgo.org/xr/maze.html)
@@ -81,7 +79,7 @@ Links notiert:
 
 
 To debug, changes should get valide without cashe used:
-* about:config
+* about:config  --  about:addons
 * browser.cache.disk.enable = false
 * browser.cache.memory.enable = false
 * browser.cache.offline.enable = false
