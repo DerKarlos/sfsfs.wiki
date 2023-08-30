@@ -4,27 +4,27 @@
 
 
 
-* [lh](https://192.168.1.9:8080/sfsfs/rsim.html)     [rsim](https://osmgo.org/xr/rsim.html)
-* [lh](https://192.168.1.9:8080/sfsfs/blocks.html) [Blocks](https://osmgo.org/xr/blocks.html)
-* [lh](https://192.168.1.9:8080/sfsfs/stars.html)   [Stars](https://osmgo.org/xr/stars.html)
-* [MAZE](https://osmgo.org/xr/maze.html)
+* [lh](https://192.168.1.9:8080/sfsfs/rsim.html)     [rsim](https://osmgo.org/sfsfs/rsim.html)
+* [lh](https://192.168.1.9:8080/sfsfs/blocks.html) [Blocks](https://osmgo.org/sfsfs/blocks.html)
+* [lh](https://192.168.1.9:8080/sfsfs/stars.html)   [Stars](https://osmgo.org/sfsfs/stars.html)
+* [MAZE](https://osmgo.org/sfsfs/maze.html)
 
 Test-Matrix: Playground/HTML WebVR/XR/Automatik+useXR/polyfill/6Axen Mac/iOS/Quest Teleport
 
-* im-hmd:  [lh](https://192.168.1.9:8080/sfsfs/test_im_hmd.html) / [https](https://osmgo.org/xr/test_im_hmd.html) --
-  Check:   [lh](https://192.168.1.9:8080/sfsfs/check.html) / [https](https://osmgo.org/xr/check.html) 
+* im-hmd:  [lh](https://192.168.1.9:8080/sfsfs/test_im_hmd.html) / [https](https://osmgo.org/sfsfs/test_im_hmd.html) --
+  Check:   [lh](https://192.168.1.9:8080/sfsfs/check.html) / [https](https://osmgo.org/sfsfs/check.html) 
 * WebVR:
 [lh](https://192.168.1.9:8080/sfsfs/webvr.html) / 
-[https](https://osmgo.org/xr/webvr.html) / 
+[https](https://osmgo.org/sfsfs/webvr.html) / 
 [play](https://www.babylonjs-playground.com/#3BNJN2#15)[.](https://www.babylonjs-playground.com/#12CRTH#1)[.](https://playground.babylonjs.com/#TAFSN0#230) / 
-[useXR](https://osmgo.org/xr/webvr.html?useXR)
+[useXR](https://osmgo.org/sfsfs/webvr.html?useXR)
 * WebXR:
 [lh](https://192.168.1.9:8080/sfsfs/webxr.html) / 
-[https](https://osmgo.org/xr/webxr.html)
+[https](https://osmgo.org/sfsfs/webxr.html)
 [play](https://www.babylonjs-playground.com/#3BNJN2#16)[..](https://babylonjs-playground.com/#F41V6N) /
 * polyfill: 
 [lh](https://192.168.1.9:8080/sfsfs/polyfill.html) 
-[https](https://osmgo.org/xr/polyfill.html) / 
+[https](https://osmgo.org/sfsfs/polyfill.html) / 
 [play](https://www.babylonjs-playground.com/#JA1ND3#260)
 [.](https://www.babylonjs-playground.com/#3BNJN2#17) /
 (https und lh reagieren ungleich falsch)
