@@ -86,3 +86,6 @@ To debug, changes should get valide without cashe used:
 * browser.cache.offline.enable = false
 
 
+
+BEKANNTE PROBLEME:
+In https://cdn.jsdelivr.net/npm/webxr-polyfill@latest/build/webxr-polyfill.js wird navigator.userAgent genutzt, was Chrome bald abschafft. Ein neues polyfill wird es kaum geben. Es sollte besser garnicht mehr genutzt werden.
