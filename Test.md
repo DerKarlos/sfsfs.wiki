@@ -7,7 +7,8 @@
 * [lh](https://192.168.1.9:8080/sfsfs/rsim.html)     [rsim](https://osmgo.org/sfsfs/rsim.html)
 * [lh](https://192.168.1.9:8080/sfsfs/blocks.html) [Blocks](https://osmgo.org/sfsfs/blocks.html)
 * [lh](https://192.168.1.9:8080/sfsfs/stars.html)   [Stars](https://osmgo.org/sfsfs/stars.html)
-* [MAZE](https://osmgo.org/sfsfs/maze.html)
+* [LH](https://192.168.1.9:8080/sfsfs/maze.html)     [MAZE](https://osmgo.org/sfsfs/maze.html)
+
 
 Test-Matrix: Playground/HTML WebVR/XR/Automatik+useXR/polyfill/6Axen Mac/iOS/Quest Teleport
 
